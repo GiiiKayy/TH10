@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Chat Realtime</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="login-screen" class="container">
+        <h2>Tham gia Chat</h2>
+        <input type="text" id="username" placeholder="Nhập tên của bạn...">
+        <button onclick="joinChat()">Vào phòng</button>
+    </div>
+
+    <div id="chat-screen" class="container" style="display: none;">
+        <div class="sidebar">
+            <h3>Đang online</h3>
+            <ul id="user-list"></ul>
+        </div>
+        <div class="chat-area">
+            <div class="chat-header">
+                <span id="chat-with-name">Chọn một người để chat</span>
+            </div>
+            <div id="messages"></div>
+            <div class="input-group">
+                <input type="text" id="msg-input" placeholder="Nhập tin nhắn...">
+                <button onclick="sendMessage()">Gửi</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
